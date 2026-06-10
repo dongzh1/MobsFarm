@@ -13,10 +13,10 @@ version = "1.0.0"
 
 easylib {
     env {
-        mainClassName = "com.error0403.github.MobsFarm"
+        mainClassName = "com.error0403.mobsfarm.MobsFarm"
         pluginName = "MobsFarm"
         kotlinVersion = ktVersion
-        authors.add("xbaimiao")
+        authors.add("error_0403")
     }
     version = easylibVersion
 //    library("com.zaxxer:HikariCP:4.0.3", true)
@@ -37,8 +37,7 @@ repositories {
 dependencies {
     compileOnly("org.jetbrains.kotlinx:kotlinx-coroutines-core:1.7.3")
     compileOnly(kotlin("stdlib-jdk8"))
-    compileOnly("io.papermc.paper:paper-api:1.18.2-R0.1-SNAPSHOT")
-//    compileOnly("org.spigotmc:spigot-api:1.18.2-R0.1-SNAPSHOT")
+    compileOnly("org.spigotmc:spigot-api:1.14.4-R0.1-SNAPSHOT")
     compileOnly(fileTree("libs"))
 }
 

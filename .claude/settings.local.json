@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(where java 2>&1 && java -version 2>&1)",
+      "Bash(ls \"C:/Program Files/Java/latest/\" 2>&1 && \"C:/Program Files/Java/latest/bin/javac\" -version 2>&1)",
+      "Bash(tail:*)",
+      "WebSearch",
+      "WebFetch(domain:deepwiki.com)",
+      "WebFetch(domain:www.spigotmc.org)",
+      "WebFetch(domain:github.com)"
+    ]
+  }
+}

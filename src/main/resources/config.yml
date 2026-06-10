@@ -1,0 +1,72 @@
+# MobsFarm 生物农场配置
+
+# 世界过滤模式: WHITELIST(白名单) 或 BLACKLIST(黑名单)
+world-mode: WHITELIST
+
+# 世界列表 (根据模式决定是生效还是不生效的世界)
+worlds:
+  - world
+
+# 生物过滤模式: WHITELIST(白名单) 或 BLACKLIST(黑名单)
+mob-mode: WHITELIST
+
+# 生物列表 (使用 Bukkit EntityType 名称)
+mobs:
+  - COW
+  - PIG
+  - SHEEP
+  - CHICKEN
+  - RABBIT
+
+# 性别符号
+gender:
+  male: "§b♂"
+  female: "§d♀"
+
+# 心情值设置
+mood:
+  default: 0
+  max: 100
+
+# 喂养配置 (按生物类型区分)
+# 物品格式:
+#   原版物品:       WHEAT 或 vanilla:WHEAT
+#   MythicMobs:    mythicmobs:物品ID
+#   MMOItems:      mmoitems:类型:物品ID
+#   NeigeItems:    neigeitems:物品ID
+#   ItemsAdder:    itemsadder:命名空间:物品ID
+#   Oraxen:        oraxen:物品ID
+#   CraftEngine:   craftengine:命名空间:物品ID
+feed-items:
+  COW:
+    WHEAT: 10
+    APPLE: 15
+    GOLDEN_APPLE: 50
+    # mythicmobs:magic_wheat: 30
+  PIG:
+    CARROT: 10
+    POTATO: 8
+    BEETROOT: 8
+    GOLDEN_CARROT: 30
+    # neigeitems:golden_feed: 40
+  SHEEP:
+    WHEAT: 10
+    APPLE: 15
+  CHICKEN:
+    WHEAT_SEEDS: 10
+    MELON_SEEDS: 10
+    PUMPKIN_SEEDS: 10
+    BEETROOT_SEEDS: 10
+  RABBIT:
+    CARROT: 10
+    GOLDEN_CARROT: 30
+    DANDELION: 15
+
+# 交配配置
+breed:
+  # 触发交配的物品 (支持上述所有物品格式)
+  item: GOLDEN_CARROT
+  # 交配冷却时间(秒)
+  cooldown: 300
+  # 生崽后父母心情值重置为
+  mood-reset: 0
